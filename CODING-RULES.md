@@ -22,3 +22,11 @@
 
 ## Quy tắc đặt tên
 Đặt tên class html, css, js
+
+****
+
+## Yêu cầu khi nhận task code
+* Phải tạo một branch(nhánh) từ branch chứa source của dự án để tránh ảnh hưởng đến branch `master`.
+* Đặt tên branch là mã của task được nhận
+vd: `#1`
+* Sau khi code xong và push(đẩy) lên remote repo(github) thì phải tạo một `merge request` và assign cho `team lead`
